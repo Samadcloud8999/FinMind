@@ -1,0 +1,24 @@
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased font-sans select-none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Стили для скроллбара (чтобы не портил UI) */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full;
+}
+
+/* Активный NavLink в боковом меню */
+.active-nav {
+  @apply bg-[#1E3A8A] text-white shadow-lg shadow-blue-900/20;
+}
+

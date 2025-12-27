@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+/* Делает ВЕСЬ текст на странице чёрным */
+*,
+*::before,
+*::after {
+  color: #000000 !important;
+}
+
+/* Дополнительно: убирает возможные серые/белые текста в тёмной теме */
+html,
+body {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+/* Если хочешь оставить возможность скролла и не сломать ничего другого */
+input::placeholder,
+textarea::placeholder {
+  color: #666666 !important; /* чуть светлее для плейсхолдеров */
+}
